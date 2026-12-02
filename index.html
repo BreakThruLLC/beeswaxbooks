@@ -121,6 +121,17 @@ h2{color:var(--navy);font-size:1.6em;line-height:1.2;margin:0 0 .5em;text-wrap:b
 .banner{display:block;width:100%;height:auto;border-radius:8px;margin:.3em 0 1.1em;}
 @media (max-width:600px){.owners{gap:8px;padding-top:20px;}}
 
+.rr-group{font-family:var(--sans);font-size:.95em;color:var(--navy);margin:1.4em 0 .5em;padding-bottom:.3em;border-bottom:2px solid var(--honey);}
+.rr{list-style:none;padding:0;margin:0;display:grid;gap:.9em;}
+.rr li a{font-weight:bold;color:var(--navy);text-decoration:none;font-size:1.08em;}
+.rr li a:hover{text-decoration:underline;}
+.rr li.has-seal{display:flex;gap:16px;align-items:center;}
+.rr li.has-seal > div{flex:1;min-width:0;}
+.rr .seal{width:84px;height:auto;flex:0 0 auto;}
+.rr .disclose{font-family:var(--sans);font-size:.82em;color:var(--muted);font-style:italic;}
+.rr-by{font-family:var(--sans);font-size:.85em;color:var(--muted);}
+.rr li p{margin:.2em 0 0;}
+
 .steps{list-style:none;padding:0;margin:1em 0 0;display:grid;gap:14px;counter-reset:s;}
 .steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start;
   border:1px solid var(--line);border-left:5px solid var(--honey);border-radius:8px;padding:.9em 1em;background:#fcfcfd;}
@@ -174,6 +185,7 @@ h2{color:var(--navy);font-size:1.6em;line-height:1.2;margin:0 0 .5em;text-wrap:b
   <a class="brand" href="#top">Beeswax Books</a>
   <a href="#why">Why Beeswax</a>
   <a href="#books">Our Books</a>
+  <a href="/bookshelf/">Bookshelf</a>
 </div></div>
 
 <header class="hero" id="top"><div class="in pad">
@@ -255,6 +267,13 @@ h2{color:var(--navy);font-size:1.6em;line-height:1.2;margin:0 0 .5em;text-wrap:b
     <p class="win">Your next win is a chapter away.</p>
     <div class="btns"><a class="btn navy" href="https://link.amazon/B06EBG1gq" target="_blank" rel="sponsored noopener">Get the Book &rarr;</a></div>
   </div>
+</section>
+
+<section id="reading">
+  <p class="label">Recommended Reading</p>
+  <h2>Books we love from other publishers</h2>
+  <p>Our hand-picked shelf of proven books on growth, money, marketing, and leadership, each with a short note on why it&rsquo;s worth your time.</p>
+  <div class="btns"><a class="btn ghost" href="/bookshelf/">Visit the Bookshelf &rarr;</a></div>
 </section>
 
 <section id="founder">
